@@ -2,11 +2,8 @@
 
 A floating teleprompter that grows from a small trigger into a script editor, collapses into a REC pill, then expands into a karaoke-style prompter that sweeps through the script word by word — all inside one measured, morphing container.
 
-<!-- HERO GIF: replace this comment with the demo GIF. Suggested embed:
-<p align="center">
-  <img width="800" height="600" alt="expo-teleprompter demo" src="TODO_HERO_GIF_URL" />
-</p>
--->
+
+<img width="1080" height="607" alt="km_20261107_1080p_60f_20261209_033450-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/126c13b4-6c06-4a39-a33f-e7fa4a531794" />
 
 ---
 
